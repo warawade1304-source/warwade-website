@@ -1,0 +1,1 @@
+fetch('custom-pages.json?t='+Date.now()).then(function(r){return r.json()}).then(function(l){var m=document.querySelector('.menu');if(m)l.forEach(function(p){var a=document.createElement('a');a.href=p.id+'.html';a.textContent=p.menu;m.appendChild(a)})}).catch(function(){});
